@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sudoku Solver</h1>
+        <p class="subtitle">Enter numbers 1-9, then click Solve</p>
+
+        <div id="message" class="message">
+            <span id="messageText"></span>
+            <span class="message-close" onclick="closeMessage()">✕</span>
+        </div>
+
+        <div class="sudoku-grid" id="sudokuGrid"></div>
+
+        <div class="buttons">
+            <button class="btn-solve" onclick="solveSudoku()">Solve Puzzle</button>
+            <button class="btn-example" onclick="loadExample()">Load Example</button>
+            <button class="btn-clear" onclick="clearGrid()">Clear All</button>
+        </div>
+
+        <div class="instructions">
+            <strong>How to use:</strong>
+            <ul style="margin-left: 20px; margin-top: 8px;">
+                <li>Click on a cell and type a number (1-9)</li>
+                <li>Empty cells are for the puzzle</li>
+                <li>Red highlighting shows conflicts</li>
+                <li>Click "Solve Puzzle" to auto-solve</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
